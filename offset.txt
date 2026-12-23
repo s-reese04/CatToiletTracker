@@ -1,1 +1,0 @@
-spiffs       type=0x01 sub=0x82 offset=0x00c90000 size=0x360000

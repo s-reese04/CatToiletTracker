@@ -5,3 +5,7 @@
 data/secrets.txt
 data/*
 .git
+lib/*
+include/*
+test/*
+offset.txt
